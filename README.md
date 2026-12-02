@@ -17,6 +17,8 @@ Construyo apps Android y experiencias interactivas.
 - **Visión por computadora:** entreno mis propios modelos (**YOLO**) y uso **MediaPipe** para controlar personajes 3D con el cuerpo y las manos.
 - **Videojuegos y 3D:** **Godot** para móvil y **Blender** para modelado, con scripts de Python.
 - Me importan la arquitectura feature-first, que las apps funcionen sin internet y las pruebas automatizadas.
+- Trabajo con **Spec Driven Development (SDD)**: primero la especificación, el diseño y las tareas, y después el código. Las decisiones de arquitectura las dejo por escrito en **ADRs**.
+- Programo con asistentes de IA (**Claude Code**) como copiloto: yo defino la idea, el diseño y las pruebas, y reviso cada cambio hasta entenderlo.
 - Abierto a colaborar en proyectos.
 
 ---
@@ -259,6 +261,17 @@ la **mesa** de ofrenda, leer la **coca** y quemar la **wajt'a** para devolver el
 
 [![Jugar ahora](https://img.shields.io/badge/▶_Jugar_ahora-E8A33D?style=for-the-badge&logoColor=white)](https://nobody2077.github.io/-Aprendizaje-Basado-en-Retos-Videojuego/)
 [![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/-Aprendizaje-Basado-en-Retos-Videojuego)
+
+---
+
+## <img src="https://api.iconify.design/tabler/folders.svg?color=%233D9DB8" width="24" align="top"> Más proyectos
+
+- **[SaurioNavidad](https://github.com/Nobody2077/saurio_navidad)** — App de recuerdos para regalar en Navidad: un árbol que crece con cada foto, nota o audio, un calendario de diciembre que desbloquea un recuerdo por día, un cofre con cápsulas sorpresa, villancicos de dominio público y avisos diarios. Las actualizaciones se instalan encima sin perder los recuerdos guardados.
+  *Flutter · Dart · CustomPainter · flutter_animate · audioplayers · record · notificaciones locales*
+- **[Weapon HUD Scanner](https://github.com/Nobody2077/Simulador_GantzScannerGun)** — HUD de ciencia ficción sobre la cámara en vivo: detecta personas, traba un objetivo con una máquina de estados y estima la distancia con un modelo pinhole. Todo en el dispositivo, sin internet.
+  *Flutter · Dart · ML Kit · CustomPainter · Kotlin*
+- **[Our Journey](https://github.com/Nobody2077/Album-for-Parejas-app-)** — Álbum digital para parejas en Bolivia: en vez de contar días, coleccionan experiencias por departamento y las documentan con fotos, notas y corazones. Offline-first, hecho con *Spec Driven Development*.
+  *Flutter · Dart · Riverpod · Hive · GoRouter*
 
 ---
 
