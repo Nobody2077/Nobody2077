@@ -264,6 +264,26 @@ la **mesa** de ofrenda, leer la **coca** y quemar la **wajt'a** para devolver el
 
 ---
 
+### <img src="https://api.iconify.design/tabler/robot.svg?color=%233D9DB8" width="20" align="top"> Boxing Meca · Boxeo de robots con tu cuerpo
+
+Juego de boxeo de robots que se juega **sentado frente a la webcam**: tus brazos reales mueven los brazos de tu
+robot 3D. Lanzas golpes de verdad, te cubres con los puños e inclinas el torso para esquivar y caminar.
+
+<p align="center">
+  <img src="./proyectos/boxing-meca.jpg" width="100%" alt="Boxing Meca: los dos robots se golpean en el ring con el HUD holográfico y un COMBO x2">
+</p>
+
+- **MediaPipe Pose** sigue tus hombros, codos y manos; una calibración de 3 s aprende tu guardia.
+- Reconoce **recto, gancho y uppercut** por la trayectoria de tu mano.
+- Rival con IA que **se adapta a ti**: combos, fintas, contragolpes y tres dificultades.
+- HUD holográfico con daño por zona. Todo corre en el navegador, sin internet.
+
+**Tecnologías:** JavaScript · three.js · MediaPipe Pose · WebGL
+
+[![Ver capturas](https://img.shields.io/badge/Ver_capturas-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/boxing-meca)
+
+---
+
 ## <img src="https://api.iconify.design/tabler/folders.svg?color=%233D9DB8" width="24" align="top"> Más proyectos
 
 - **[SaurioNavidad](https://github.com/Nobody2077/saurio_navidad)** — App de recuerdos para regalar en Navidad: un árbol que crece con cada foto, nota o audio, un calendario de diciembre que desbloquea un recuerdo por día, un cofre con cápsulas sorpresa, villancicos de dominio público y avisos diarios. Las actualizaciones se instalan encima sin perder los recuerdos guardados.
@@ -272,6 +292,8 @@ la **mesa** de ofrenda, leer la **coca** y quemar la **wajt'a** para devolver el
   *Flutter · Dart · ML Kit · CustomPainter · Kotlin*
 - **[Our Journey](https://github.com/Nobody2077/Album-for-Parejas-app-)** — Álbum digital para parejas en Bolivia: en vez de contar días, coleccionan experiencias por departamento y las documentan con fotos, notas y corazones. Offline-first, hecho con *Spec Driven Development*.
   *Flutter · Dart · Riverpod · Hive · GoRouter*
+- **[MouseBot](https://github.com/Nobody2077/mousebot)** — Robot autónomo de laberinto que armé y programé para una competencia, sobre un chasis de cartón hecho a mano. Tiene dos estrategias: *flood fill*, que guarda el mapa en la EEPROM y llega más directo en cada intento, y un seguidor de pared con control PD para pasillos estrechos. La bitácora documenta las fallas reales de la noche de pruebas y cómo se resolvió cada una.
+  *Arduino (C++) · L298N · HC-SR04 · PWM · control PD*
 
 ---
 
