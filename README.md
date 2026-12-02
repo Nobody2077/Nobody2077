@@ -61,6 +61,14 @@ Construyo apps Android y experiencias interactivas.
   </a>
 </p>
 
+**<img src="https://api.iconify.design/tabler/cpu.svg?color=%233D9DB8" width="18" align="top"> Hardware y robótica**
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=arduino,cpp" />
+  </a>
+</p>
+
 **<img src="https://api.iconify.design/tabler/database.svg?color=%233D9DB8" width="18" align="top"> Bases de datos**
 
 <p align="center">
@@ -183,6 +191,26 @@ La uso todos los días en mi tablet.
 
 ---
 
+### <img src="https://api.iconify.design/tabler/christmas-tree.svg?color=%233D9DB8" width="20" align="top"> SaurioNavidad · Un árbol de recuerdos
+
+App Android que hice para **regalar en Navidad**: un árbol que crece con cada foto, nota o audio que guardas, y
+un dinosaurio que te acompaña. En diciembre, un calendario desbloquea un recuerdo por día.
+
+<p align="center">
+  <img src="./proyectos/saurio-navidad.jpg" width="100%" alt="SaurioNavidad: el árbol con esferas de recuerdos, el calendario emocional, el cofre de cápsulas y un recuerdo abierto">
+</p>
+
+- Árbol, cielo, nieve y dinosaurio dibujados con **CustomPainter**; cada recuerdo es una esfera del árbol.
+- **Calendario emocional** de diciembre y un **cofre de cápsulas** que solo se abren en su fecha.
+- Fotos, notas y **audios grabados** en la app, villancicos de dominio público y avisos diarios.
+- Las actualizaciones se instalan **encima sin perder los recuerdos**: misma firma y migración de datos probada.
+
+**Tecnologías:** Flutter · Dart · CustomPainter · flutter_animate · audioplayers · record · notificaciones locales
+
+[![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/saurio_navidad)
+
+---
+
 ### <img src="https://api.iconify.design/tabler/hand-stop.svg?color=%233D9DB8" width="20" align="top"> Gesture Puppet
 
 Un personaje 3D que obedece los gestos de mi mano a través de la cámara web, unido a mis dedos con **hilos de marioneta**.
@@ -246,24 +274,6 @@ App Android que reconoce **dos juguetes en tiempo real** con la cámara. Entren�
 
 ---
 
-### <img src="https://api.iconify.design/tabler/mountain.svg?color=%233D9DB8" width="20" align="top"> Yatiri · La mesa del equilibrio
-
-Mini videojuego web inspirado en la cultura aymara de La Paz y El Alto. Eres un **yatiri** que debe reunir
-la **mesa** de ofrenda, leer la **coca** y quemar la **wajt'a** para devolver el equilibrio a la Pachamama.
-
-- Nivel 1: Mercado de las Brujas, recoge ingredientes esquivando a los Anchanchus.
-- Nivel 2: La Ceja de El Alto, con enemigos que persiguen y granizo.
-- Nivel 3: lectura de la coca, un juego de memoria con símbolos andinos.
-- Puntaje y ranking de los 5 mejores guardado en el navegador.
-- Proyecto en equipo · funciona sin instalación ni internet.
-
-**Tecnologías:** HTML5 · CSS3 · JavaScript · jQuery
-
-[![Jugar ahora](https://img.shields.io/badge/▶_Jugar_ahora-E8A33D?style=for-the-badge&logoColor=white)](https://nobody2077.github.io/-Aprendizaje-Basado-en-Retos-Videojuego/)
-[![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/-Aprendizaje-Basado-en-Retos-Videojuego)
-
----
-
 ### <img src="https://api.iconify.design/tabler/robot.svg?color=%233D9DB8" width="20" align="top"> Boxing Meca · Boxeo de robots con tu cuerpo
 
 Juego de boxeo de robots que se juega **sentado frente a la webcam**: tus brazos reales mueven los brazos de tu
@@ -284,10 +294,28 @@ robot 3D. Lanzas golpes de verdad, te cubres con los puños e inclinas el torso 
 
 ---
 
+### <img src="https://api.iconify.design/tabler/mountain.svg?color=%233D9DB8" width="20" align="top"> Yatiri · La mesa del equilibrio
+
+Mini videojuego web inspirado en la cultura aymara de La Paz y El Alto. Eres un **yatiri** que debe reunir
+la **mesa** de ofrenda, leer la **coca** y quemar la **wajt'a** para devolver el equilibrio a la Pachamama.
+
+- Nivel 1: Mercado de las Brujas, recoge ingredientes esquivando a los Anchanchus.
+- Nivel 2: La Ceja de El Alto, con enemigos que persiguen y granizo.
+- Nivel 3: lectura de la coca, un juego de memoria con símbolos andinos.
+- Puntaje y ranking de los 5 mejores guardado en el navegador.
+- Proyecto en equipo · funciona sin instalación ni internet.
+
+**Tecnologías:** HTML5 · CSS3 · JavaScript · jQuery
+
+[![Jugar ahora](https://img.shields.io/badge/▶_Jugar_ahora-E8A33D?style=for-the-badge&logoColor=white)](https://nobody2077.github.io/-Aprendizaje-Basado-en-Retos-Videojuego/)
+[![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/-Aprendizaje-Basado-en-Retos-Videojuego)
+
+---
+
 ## <img src="https://api.iconify.design/tabler/folders.svg?color=%233D9DB8" width="24" align="top"> Más proyectos
 
-- **[SaurioNavidad](https://github.com/Nobody2077/saurio_navidad)** — App de recuerdos para regalar en Navidad: un árbol que crece con cada foto, nota o audio, un calendario de diciembre que desbloquea un recuerdo por día, un cofre con cápsulas sorpresa, villancicos de dominio público y avisos diarios. Las actualizaciones se instalan encima sin perder los recuerdos guardados.
-  *Flutter · Dart · CustomPainter · flutter_animate · audioplayers · record · notificaciones locales*
+- **[Usuarios · Kotlin + 3 APIs REST](https://github.com/Nobody2077/usuarios-api-rest-android)** — App Android en **Kotlin + Jetpack Compose** (MVI con StateFlow y Retrofit) que hace el CRUD de usuarios contra tres APIs REST con el mismo contrato: Node.js, PHP y **Laravel**, todas sobre **MySQL** en XAMPP. Un verificador automático prueba el contrato en las tres (21/21) y hay colección de Postman.
+  *Kotlin · Jetpack Compose · Retrofit · Laravel · Node.js · PHP · MySQL · XAMPP · Postman*
 - **[Weapon HUD Scanner](https://github.com/Nobody2077/Simulador_GantzScannerGun)** — HUD de ciencia ficción sobre la cámara en vivo: detecta personas, traba un objetivo con una máquina de estados y estima la distancia con un modelo pinhole. Todo en el dispositivo, sin internet.
   *Flutter · Dart · ML Kit · CustomPainter · Kotlin*
 - **[Our Journey](https://github.com/Nobody2077/Album-for-Parejas-app-)** — Álbum digital para parejas en Bolivia: en vez de contar días, coleccionan experiencias por departamento y las documentan con fotos, notas y corazones. Offline-first, hecho con *Spec Driven Development*.
