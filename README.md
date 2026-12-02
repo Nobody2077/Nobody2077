@@ -4,7 +4,7 @@
 
 <img src="./banner.svg" width="100%" alt="Banner HUD: Juan Cristian Yujra, móvil, IA y videojuegos">
 
-Construyo apps Android y experiencias interactivas.
+Construyo apps Android, sistemas con API y base de datos, y experiencias interactivas con IA.
 
 </div>
 
@@ -13,12 +13,14 @@ Construyo apps Android y experiencias interactivas.
 ## <img src="https://api.iconify.design/tabler/user.svg?color=%233D9DB8" width="24" align="top"> Sobre mí
 
 - Estudiante de Ingeniería de Sistemas.
-- Me especializo en **apps móviles con Flutter**; también hago web con **Laravel** y **JavaScript**.
+- Me especializo en **apps móviles con Flutter** y **Kotlin (Jetpack Compose)**; también hago APIs y web con **Laravel**, **Node.js** y **JavaScript** sobre **MySQL**.
 - **Visión por computadora:** entreno mis propios modelos (**YOLO**) y uso **MediaPipe** para controlar personajes 3D con el cuerpo y las manos.
+- **IA local:** monto modelos de lenguaje en mi propia PC (**llama.cpp**, **Ollama**) con memoria **RAG**, y conecto herramientas a la IA con servidores **MCP**.
 - **Videojuegos y 3D:** **Godot** para móvil y **Blender** para modelado, con scripts de Python.
+- **Hardware:** programo robots con **Arduino** (sensores, motores y control PD).
 - Me importan la arquitectura feature-first, que las apps funcionen sin internet y las pruebas automatizadas.
 - Trabajo con **Spec Driven Development (SDD)**: primero la especificación, el diseño y las tareas, y después el código. Las decisiones de arquitectura las dejo por escrito en **ADRs**.
-- Programo con asistentes de IA (**Claude Code**) como copiloto: yo defino la idea, el diseño y las pruebas, y reviso cada cambio hasta entenderlo.
+- Programo con agentes de IA (**Claude Code**, **Codex**, **OpenCode**) como copilotos: yo defino la idea, la especificación y las pruebas, y reviso cada cambio hasta entenderlo.
 - Abierto a colaborar en proyectos.
 
 ---
@@ -33,13 +35,20 @@ Construyo apps Android y experiencias interactivas.
   </a>
 </p>
 
-<p align="center"><i>También uso: Riverpod · Drift · GoRouter · ML Kit</i></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Jetpack_Compose-3D9DB8?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Riverpod-3D9DB8?style=flat-square" alt="Riverpod">
+  <img src="https://img.shields.io/badge/Drift-3D9DB8?style=flat-square" alt="Drift">
+  <img src="https://img.shields.io/badge/GoRouter-3D9DB8?style=flat-square" alt="GoRouter">
+  <img src="https://img.shields.io/badge/Retrofit-3D9DB8?style=flat-square" alt="Retrofit">
+  <img src="https://img.shields.io/badge/ML_Kit-3D9DB8?style=flat-square&logo=google&logoColor=white" alt="ML Kit">
+</p>
 
 **<img src="https://api.iconify.design/tabler/world.svg?color=%233D9DB8" width="18" align="top"> Web y backend**
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,js,threejs,html,css" />
+    <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,electron,js,jquery,threejs,html,css" />
   </a>
 </p>
 
@@ -51,7 +60,16 @@ Construyo apps Android y experiencias interactivas.
   </a>
 </p>
 
-<p align="center"><i>También uso: YOLO · MediaPipe · Roboflow · Google Colab</i></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/YOLO-3D9DB8?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLO">
+  <img src="https://img.shields.io/badge/MediaPipe-3D9DB8?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe">
+  <img src="https://img.shields.io/badge/Roboflow-3D9DB8?style=flat-square&logo=roboflow&logoColor=white" alt="Roboflow">
+  <img src="https://img.shields.io/badge/Google_Colab-3D9DB8?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab">
+  <img src="https://img.shields.io/badge/llama.cpp-3D9DB8?style=flat-square" alt="llama.cpp">
+  <img src="https://img.shields.io/badge/Ollama-3D9DB8?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/MCP-3D9DB8?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP">
+  <img src="https://img.shields.io/badge/Hugging_Face-3D9DB8?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face">
+</p>
 
 **<img src="https://api.iconify.design/tabler/device-gamepad-2.svg?color=%233D9DB8" width="18" align="top"> Juegos y 3D**
 
@@ -81,7 +99,7 @@ Construyo apps Android y experiencias interactivas.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
   </a>
 </p>
 
@@ -139,7 +157,7 @@ Todo corre **en la propia PC, sin internet**: el modelo de lenguaje, la memoria,
 - Memoria **RAG** con Chroma: más de 8 000 fragmentos recolectados con **Crawl4AI**.
 - Escucha con **Whisper** y habla con **Kokoro**; la boca del avatar se mueve con el volumen de la voz.
 - Avatar **VRM** con gestos, fichas de carrera con QR y un **modo expositora** que explica cómo funciona.
-- Creado y desarrollado por mí · se presenta en la **Feria Unifranz 2026** (El Alto, 25 de noviembre) junto a Brayan Quispe Mamani.
+- Creado y desarrollado por mí · presentado en la **Feria Unifranz 2026** (El Alto, 25 de noviembre) junto a Brayan Quispe Mamani.
 
 **Tecnologías:** Electron · three.js · VRM · Python · llama.cpp · Whisper · Kokoro · Chroma
 
@@ -299,6 +317,10 @@ robot 3D. Lanzas golpes de verdad, te cubres con los puños e inclinas el torso 
 Mini videojuego web inspirado en la cultura aymara de La Paz y El Alto. Eres un **yatiri** que debe reunir
 la **mesa** de ofrenda, leer la **coca** y quemar la **wajt'a** para devolver el equilibrio a la Pachamama.
 
+<p align="center">
+  <img src="./proyectos/yatiri.jpg" width="100%" alt="Yatiri: pantalla de inicio con la historia, la dificultad, el color del poncho y el ranking">
+</p>
+
 - Nivel 1: Mercado de las Brujas, recoge ingredientes esquivando a los Anchanchus.
 - Nivel 2: La Ceja de El Alto, con enemigos que persiguen y granizo.
 - Nivel 3: lectura de la coca, un juego de memoria con símbolos andinos.
@@ -327,8 +349,8 @@ la **mesa** de ofrenda, leer la **coca** y quemar la **wajt'a** para devolver el
 
 ## <img src="https://api.iconify.design/tabler/flag.svg?color=%233D9DB8" width="24" align="top"> Objetivos actuales
 
-- Publicar mi primera app en Google Play.
-- Profundizar en APIs REST: consumirlas desde Flutter y construirlas con Laravel.
+- Publicar mi primera app en Google Play (Escuadrón Bigotes).
+- Construir un sistema de inventario y ventas para pymes: panel web con **React + TypeScript**, API con **PostgreSQL** y apps móviles conectadas.
 - Seguir aplicando pruebas automatizadas y buenas prácticas en cada proyecto.
 - Crear soluciones tecnológicas para problemas de mi comunidad.
 
