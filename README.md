@@ -235,7 +235,7 @@ App Android que **uso de verdad en una tienda de ropa**. Un vendedor nuevo tarda
 colores y tallas; con esta app escribe "falda roja" y en un segundo ve la foto, el precio y cuántas quedan.
 
 <p align="center">
-  <img src="./proyectos/inventario-tienda.jpg" width="100%" alt="Inventario Tienda en la tablet: la categoría Faldas con fotos y precios, y la ficha de una falda con su stock">
+  <img src="./proyectos/inventario-tienda.svg" width="100%" alt="Inventario Tienda en la tablet de la tienda: inicio con categorías, catálogo de faldas con fotos y precios, ficha con stock y el buscador encontrando «falda roja»">
 </p>
 
 - **Buscador de varias palabras** que ignora tildes, género y plural: "roja" encuentra "Rojo".
