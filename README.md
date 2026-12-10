@@ -249,6 +249,27 @@ colores y tallas; con esta app escribe "falda roja" y en un segundo ve la foto, 
 
 ---
 
+### <img src="https://api.iconify.design/tabler/bottle.svg?color=%233D9DB8" width="20" align="top"> Kola · Landing de producto 3D con scroll
+
+Landing page inmersiva de una bebida inventada. Una botellita de vidrio en **3D en tiempo real** gira y cambia de
+sabor mientras haces scroll, y al final aparecen los tres sabores. Es **responsive**: la probé en computadora,
+tablet y iPhone.
+
+<p align="center">
+  <img src="./proyectos/kola-landing.svg" width="100%" alt="Kola en computadora: portada con la botella, capítulos Original y Lima que cambian etiqueta y color de fondo, y el final con los tres sabores">
+</p>
+
+- Botella **hecha con código** (`LatheGeometry`), con vidrio físico, **gotas de condensación** y etiqueta por sabor.
+- **Scrollytelling:** una sección *sticky* de 4 capítulos donde el progreso del scroll controla giro, sabor y fondo.
+- **Responsive por forma de pantalla**, con textos fluidos y `svh`/`lvh` para que no salte en Safari.
+- Reglas de diseño propias: paleta, tipografía, espaciado y animaciones cortas con ease-out.
+
+**Tecnologías:** HTML · CSS · JavaScript · Three.js (WebGL) · GitHub Pages
+
+[![Ver demo en vivo](https://img.shields.io/badge/Ver_demo_en_vivo-3D9DB8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nobody2077.github.io/kola-landing/) [![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/kola-landing)
+
+---
+
 ### <img src="https://api.iconify.design/tabler/hand-stop.svg?color=%233D9DB8" width="20" align="top"> Gesture Puppet
 
 Un personaje 3D que obedece los gestos de mi mano a través de la cámara web, unido a mis dedos con **hilos de marioneta**.
