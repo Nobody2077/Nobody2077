@@ -229,6 +229,26 @@ un dinosaurio que te acompaña. En diciembre, un calendario desbloquea un recuer
 
 ---
 
+### <img src="https://api.iconify.design/tabler/hanger.svg?color=%233D9DB8" width="20" align="top"> Inventario Tienda · Catálogo para el mostrador
+
+App Android que **uso de verdad en una tienda de ropa**. Un vendedor nuevo tarda semanas en memorizar precios,
+colores y tallas; con esta app escribe "falda roja" y en un segundo ve la foto, el precio y cuántas quedan.
+
+<p align="center">
+  <img src="./proyectos/inventario-tienda.jpg" width="100%" alt="Inventario Tienda en la tablet: la categoría Faldas con fotos y precios, y la ficha de una falda con su stock">
+</p>
+
+- **Buscador de varias palabras** que ignora tildes, género y plural: "roja" encuentra "Rojo".
+- Stock por **talla y color**, filtro por público y botones de categoría grandes, estilo kiosco.
+- **Ventas con dashboard** (hoy, 7 y 30 días), guardadas en transacciones para no perder datos si la tablet se cuelga.
+- Funciona **sin internet** con SQLite; 69 pruebas automáticas y diseño Liquid Glass para tablet.
+
+**Tecnologías:** Flutter · Dart · SQLite (sqflite) · image_picker · Phosphor Icons · audioplayers
+
+[![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/inventario-tienda-flutter)
+
+---
+
 ### <img src="https://api.iconify.design/tabler/hand-stop.svg?color=%233D9DB8" width="20" align="top"> Gesture Puppet
 
 Un personaje 3D que obedece los gestos de mi mano a través de la cámara web, unido a mis dedos con **hilos de marioneta**.
