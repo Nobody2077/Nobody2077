@@ -249,6 +249,28 @@ colores y tallas; con esta app escribe "falda roja" y en un segundo ve la foto, 
 
 ---
 
+### <img src="https://api.iconify.design/tabler/flower.svg?color=%233D9DB8" width="20" align="top"> Detallitos A&F · Catálogo para una clienta real
+
+Página web **en uso** para un emprendimiento de ramos hechos a mano en La Paz y El Alto. La dueña vendía solo por
+TikTok; ahora tiene un catálogo que se recorre como historias y cada pedido le llega por WhatsApp **ya armado, con
+el link a la foto del ramo**. Aprobada por la clienta y publicada aquí con su permiso.
+
+<p align="center">
+  <img src="./proyectos/detallitos.jpg" width="100%" alt="Detallitos A&F en el celular: portada, temporada de graduaciones, un ramo K-pop en marco de arco, la ventana del pedido y el final con TikTok y WhatsApp">
+</p>
+
+- **Feed vertical** con `scroll-snap` nativo: cada ramo en pantalla completa, en un marco de arco, y el fondo cambia de color por colección.
+- **Pedido por WhatsApp** con `<dialog>` nativo: ocasión, frase de la banda y fecha, y el link exacto del ramo.
+- **Tema de temporada** en un solo atributo (`data-tema="navidad"`): paleta, guirnalda de luces y nieve en `<canvas>` que respeta «reducir movimiento».
+- Fotos reales de la tienda, sin IA generativa: «modo retrato» con una máscara de **rembg** y exportación en WebP.
+- **Despliegue continuo en Netlify:** cada `git push` actualiza la página en vivo.
+
+**Tecnologías:** HTML · CSS · JavaScript · Python (Pillow, rembg) · Netlify
+
+[![Ver página en vivo](https://img.shields.io/badge/Ver_página_en_vivo-3D9DB8?style=for-the-badge&logo=netlify&logoColor=white)](https://detallitos-af.netlify.app/) [![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/detallitos-af)
+
+---
+
 ### <img src="https://api.iconify.design/tabler/bottle.svg?color=%233D9DB8" width="20" align="top"> Kola · Landing de producto 3D con scroll
 
 Landing page inmersiva de una bebida inventada. Una botellita de vidrio en **3D en tiempo real** gira y cambia de
@@ -267,6 +289,27 @@ tablet y iPhone.
 **Tecnologías:** HTML · CSS · JavaScript · Three.js (WebGL) · GitHub Pages
 
 [![Ver demo en vivo](https://img.shields.io/badge/Ver_demo_en_vivo-3D9DB8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nobody2077.github.io/kola-landing/) [![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/kola-landing)
+
+---
+
+### <img src="https://api.iconify.design/tabler/shirt.svg?color=%233D9DB8" width="20" align="top"> Uyu · Catálogo de poleras con efecto cortina
+
+Catálogo de una marca inventada que avanza **hacia los lados**: cada color es una lámina con su nombre gigante y,
+al pasar de una a otra, la polera del modelo **cambia justo en el borde de la lámina**, como una cortina. Eliges
+talla, armas el pedido y se envía listo por WhatsApp.
+
+<p align="center">
+  <img src="./proyectos/uyu-catalogo.jpg" width="100%" alt="Uyu en el celular: lámina negra, la cortina partiendo la polera en marino y vino, y el panel del pedido con el total">
+</p>
+
+- **Una sola foto, seis colores:** máscara de la polera con `u2net_cloth_seg` y teñido *multiply* que conserva arrugas y sombras.
+- **La cortina:** en cada cuadro, JavaScript recorta cada foto con `clip-path: inset()` según el borde de su lámina.
+- Scroll horizontal **nativo** con `scroll-snap`: con el dedo, la rueda del mouse o las flechas.
+- Pedido en `<dialog>` con *liquid glass*, precio por mayor automático y guardado en `localStorage`.
+
+**Tecnologías:** HTML · CSS · JavaScript · Python (rembg) · GitHub Pages
+
+[![Ver demo en vivo](https://img.shields.io/badge/Ver_demo_en_vivo-3D9DB8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nobody2077.github.io/uyu-catalogo/) [![Ver repositorio](https://img.shields.io/badge/Ver_repositorio-181717?style=for-the-badge&logo=github)](https://github.com/Nobody2077/uyu-catalogo)
 
 ---
 
